@@ -5,7 +5,7 @@ export function Logo({ className }: { className?: string }) {
   return (
     <div className={cn('relative', className)}>
       <Image
-        src="https://i.postimg.cc/qRz4cQ0T/logo-fechou-5.png"
+        src="https://i.postimg.cc/vmp9ZQbX/Logofechou.png"
         alt="Logo FECHOU"
         width={180}
         height={45}
