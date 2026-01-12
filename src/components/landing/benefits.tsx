@@ -6,7 +6,6 @@ export function Benefits() {
     "Envio rápido e fácil do link da proposta por WhatsApp.",
     "Acompanhamento para saber se o cliente abriu a proposta.",
     "Sem marcas d'água ou logos de terceiros.",
-    "Totalmente gratuito e sem necessidade de cadastro.",
   ];
 
   return (
