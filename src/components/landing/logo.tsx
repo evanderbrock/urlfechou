@@ -1,10 +1,16 @@
-import type { SVGProps } from 'react';
+import Image from 'next/image';
 import { cn } from '@/lib/utils';
 
-export function Logo(props: SVGProps<SVGSVGElement>) {
+export function Logo({ className }: { className?: string }) {
   return (
-    <div className={cn('font-headline font-bold text-3xl tracking-tight text-foreground', props.className)}>
-      FECHOU
+    <div className={cn('relative', className)}>
+      <Image
+        src="https://i.postimg.cc/qRz4cQ0T/logo-fechou-5.png"
+        alt="Logo FECHOU"
+        width={180}
+        height={45}
+        priority
+      />
     </div>
   );
 }

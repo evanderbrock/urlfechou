@@ -6,7 +6,7 @@ export function Hero() {
     <section className="w-full py-20 md:py-32 lg:py-40 bg-background">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center space-y-6 text-center">
-          <Logo className="text-4xl" />
+          <Logo className="h-[45px] w-[180px]" />
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tighter font-headline max-w-4xl">
             Crie sua proposta em 2 minutos. Envie no WhatsApp e... Fechou.
           </h1>
