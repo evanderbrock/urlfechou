@@ -6,7 +6,7 @@ export function FinalCta() {
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center space-y-6 max-w-2xl mx-auto text-center">
           <h2 className="text-3xl md:text-4xl font-bold tracking-tighter font-headline">
-            Pronto para fechar mais negócios?
+            Pronto para fechar mais orçamentos?
           </h2>
           <p className="text-muted-foreground md:text-lg">
             Clique no botão abaixo e crie sua primeira proposta profissional agora mesmo. Sua próxima venda está a um clique de distância.
