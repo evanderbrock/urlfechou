@@ -9,7 +9,7 @@ export function Hero() {
             Crie seu orçamento em 2 minutos. Envie no WhatsApp e... Fechou.
           </h1>
           <p className="max-w-[700px] text-muted-foreground md:text-xl">
-            Menos “vou ver” e mais “fechou”.
+            A forma mais rápida de fechar serviço.
           </p>
           <div className="flex flex-col items-center space-y-2 pt-4">
             <Button
